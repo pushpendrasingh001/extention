@@ -1,0 +1,148 @@
+/* General Styling */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #fefeff;
+  margin: 0;
+  padding: 0;
+  width: 350px;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  color: white;
+  padding: 12px;
+  text-align: center;
+  border-bottom: 2px solid #ddd;
+  border-radius: 0 0 12px 12px;
+}
+
+header h1 {
+  font-size: 18px;
+  margin: 0;
+}
+
+main {
+  padding: 12px;
+}
+
+h2 {
+  font-size: 16px;
+  margin: 8px 0;
+  color: #444;
+}
+
+.devices-section {
+  margin-bottom: 15px;
+}
+
+/* Device list grid */
+.device-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 3 per row */
+  gap: 10px;
+}
+
+/* Device items */
+.device-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #f7d9fc, #cdeed3, #c5e2f3);
+  padding: 6px 8px;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 12px;
+}
+
+.device-item:hover {
+  background: #f0f9ff;
+}
+
+.device-label {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* space between checkbox and text */
+}
+
+.device-label input[type="checkbox"] {
+  margin: 0;
+}
+
+.device-name {
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.device-dim {
+  margin-left: 3px;
+  font-size: 11px;
+  color: #353333;
+}
+
+/* Delete button */
+.delete-btn {
+  font-size: 11px;
+  padding: 2px 6px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin-left: auto;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  gap: 10px;
+}
+
+button {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  color: white;
+  flex: 1;
+}
+
+.btn-primary:hover {
+  opacity: 0.7;
+}
+
+.btn-secondary {
+  background: #d5d6da;
+  color: #292727;
+  flex: 1;
+}
+
+.btn-secondary:hover {
+  background: #adadb1;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  font-size: 12px;
+  padding: 10px;
+  background: linear-gradient(135deg, #f7d9fc, #cdeed3, #c5e2f3);
+  border-top: 1px solid #eee;
+  border-radius: 12px 12px 0 0;
+}

@@ -1,0 +1,123 @@
+/* General Styling */
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #8f8e8f;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full height for centering */
+}
+
+/* Card Container */
+.card {
+  width: 400px;
+  height: 300px;
+  background: linear-gradient(35deg, #d7f7f7, #d8c5d5, #d6e9ec);
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 30px; /* ✅ more padding */
+  overflow: hidden; /* ✅ hides both X and Y overflow */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-sizing: border-box; /* ✅ ensures padding is included inside 200x200 */
+}
+
+/* Page Header */
+h2 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #444;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 4px;
+  text-align: center;
+}
+
+h3 {
+  font-size: 14px;
+  margin: 12px 0 6px;
+  color: #555;
+}
+
+/* Device List */
+#deviceList {
+  flex: 1;
+  margin-bottom: 10px;
+  overflow-y: auto;
+}
+
+#deviceList div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  padding: 6px 8px;
+  margin: 4px 0;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* Input Fields */
+input {
+  display: block;
+  width: calc(100% - 14px);
+  margin: 4px 0;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 12px;
+}
+
+input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+/* Buttons */
+button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Add Device Button */
+#addDevice {
+  width: 100%;
+  margin-top: 6px;
+  background: linear-gradient(135deg, #4f46e5, #06b6d4);
+  color: white;
+}
+
+#addDevice:hover {
+  opacity: 0.9;
+}
+
+/* Remove Button */
+#deviceList button {
+  background: #e5e7eb;
+  color: #333;
+  font-size: 11px;
+  padding: 4px 6px;
+}
+
+#deviceList button:hover {
+  background: #d1d5db;
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  text-align: center;
+  font-size: 10px;
+  color: #666;
+}
+footer {
+  margin-top: 10px;
+}
